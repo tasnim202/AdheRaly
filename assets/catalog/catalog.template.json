@@ -1,0 +1,2884 @@
+{
+  "schema_version": 2,
+  "catalog_version": "2026-09-02-pharmacist-images-2",
+  "groups": [
+    {
+      "group_id": "antihypertensives",
+      "name_ar": "أدوية الضغط",
+      "name_en": "Antihypertensive medicines",
+      "sort_order": 1
+    },
+    {
+      "group_id": "antidiabetics",
+      "name_ar": "أدوية السكر",
+      "name_en": "Antidiabetic medicines",
+      "sort_order": 2
+    },
+    {
+      "group_id": "cardiovascular",
+      "name_ar": "أدوية القلب",
+      "name_en": "Cardiovascular medicines",
+      "sort_order": 3
+    },
+    {
+      "group_id": "lipid_lowering",
+      "name_ar": "أدوية الدهون",
+      "name_en": "Lipid-lowering medicines",
+      "sort_order": 4
+    },
+    {
+      "group_id": "renal",
+      "name_ar": "أدوية الكلى",
+      "name_en": "Renal medicines",
+      "sort_order": 5
+    },
+    {
+      "group_id": "antithrombotics",
+      "name_ar": "أدوية السيولة",
+      "name_en": "Antithrombotic medicines",
+      "sort_order": 6
+    },
+    {
+      "group_id": "other_user_medicines",
+      "name_ar": "أدوية أخرى",
+      "name_en": "Other medicines",
+      "sort_order": 7
+    }
+  ],
+  "medicines": [
+    {
+      "medicine_id": "atorvastatin_tahor",
+      "scientific_name_ar": "Atorvastatin",
+      "scientific_name_en": "Atorvastatin",
+      "trade_name_ar": "Tahor",
+      "trade_name_en": "Tahor",
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg",
+        "80 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "images/atorvastatin_tahor.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "rosuvastatin_crestor",
+      "scientific_name_ar": "Rosuvastatin",
+      "scientific_name_en": "Rosuvastatin",
+      "trade_name_ar": "Crestor",
+      "trade_name_en": "Crestor",
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "pending/rosuvastatin_crestor.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "simvastatin_zocor",
+      "scientific_name_ar": "Simvastatin",
+      "scientific_name_en": "Simvastatin",
+      "trade_name_ar": "Zocor",
+      "trade_name_en": "Zocor",
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "pending/simvastatin_zocor.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "fenofibrate_lipanthyl",
+      "scientific_name_ar": "Fenofibrate",
+      "scientific_name_en": "Fenofibrate",
+      "trade_name_ar": "Lipanthyl",
+      "trade_name_en": "Lipanthyl",
+      "strengths": [
+        "160 mg",
+        "300 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "images/fenofibrate_lipanthyl.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "gemfibrozil_lopid",
+      "scientific_name_ar": "Gemfibrozil",
+      "scientific_name_en": "Gemfibrozil",
+      "trade_name_ar": "Lopid",
+      "trade_name_en": "Lopid",
+      "strengths": [
+        "600 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "pending/gemfibrozil_lopid.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "ezetimibe_zetia",
+      "scientific_name_ar": "Ezetimibe",
+      "scientific_name_en": "Ezetimibe",
+      "trade_name_ar": "Zetia",
+      "trade_name_en": "Zetia",
+      "strengths": [
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "pending/ezetimibe_zetia.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "atorvastatin_ezetimibe_atoreza",
+      "scientific_name_ar": "Atorvastatin + Ezetimibe",
+      "scientific_name_en": "Atorvastatin + Ezetimibe",
+      "trade_name_ar": "Atoreza",
+      "trade_name_en": "Atoreza",
+      "strengths": [
+        "10 mg/10 mg",
+        "10 mg/20 mg",
+        "10 mg/40 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "images/atorvastatin_ezetimibe_atoreza.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "rosuvastatin_ezetimibe_larosuzet",
+      "scientific_name_ar": "Rosuvastatin + Ezetimibe",
+      "scientific_name_en": "Rosuvastatin + Ezetimibe",
+      "trade_name_ar": "Larosuzet",
+      "trade_name_en": "Larosuzet",
+      "strengths": [
+        "20 mg/10 mg",
+        "40 mg/10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "pending/rosuvastatin_ezetimibe_larosuzet.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "cholestyramine_questran",
+      "scientific_name_ar": "Cholestyramine",
+      "scientific_name_en": "Cholestyramine",
+      "trade_name_ar": "Questran",
+      "trade_name_en": "Questran",
+      "strengths": [
+        "4 g"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الدهون. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved lipid-lowering medicines list. Use only as prescribed.",
+      "image_file": "images/cholestyramine_questran.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الدهون.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/lipid_lowering",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "lipid_lowering"
+      ],
+      "primary_group_id": "lipid_lowering"
+    },
+    {
+      "medicine_id": "metformin_metformin",
+      "scientific_name_ar": "Metformin",
+      "scientific_name_en": "Metformin",
+      "trade_name_ar": "Metformin",
+      "trade_name_en": "Metformin",
+      "strengths": [
+        "500 mg",
+        "850 mg",
+        "1000 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/metformin_metformin.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "metformin_glucophage_xr",
+      "scientific_name_ar": "Metformin",
+      "scientific_name_en": "Metformin",
+      "trade_name_ar": "Glucophage XR",
+      "trade_name_en": "Glucophage XR",
+      "strengths": [
+        "500 mg",
+        "750 mg",
+        "1000 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/metformin_glucophage_xr.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "glimepiride_amaryl",
+      "scientific_name_ar": "Glimepiride",
+      "scientific_name_en": "Glimepiride",
+      "trade_name_ar": "Amaryl",
+      "trade_name_en": "Amaryl",
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "3 mg",
+        "4 mg",
+        "6 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/glimepiride_amaryl.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "gliclazide_diamicron_mr",
+      "scientific_name_ar": "Gliclazide",
+      "scientific_name_en": "Gliclazide",
+      "trade_name_ar": "Diamicron MR",
+      "trade_name_en": "Diamicron MR",
+      "strengths": [
+        "30 mg",
+        "60 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/gliclazide_diamicron_mr.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "glibenclamide_glyburide_daonil",
+      "scientific_name_ar": "Glibenclamide (Glyburide)",
+      "scientific_name_en": "Glibenclamide (Glyburide)",
+      "trade_name_ar": "Daonil",
+      "trade_name_en": "Daonil",
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/glibenclamide_glyburide_daonil.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "dapagliflozin_forxiga",
+      "scientific_name_ar": "Dapagliflozin",
+      "scientific_name_en": "Dapagliflozin",
+      "trade_name_ar": "Forxiga",
+      "trade_name_en": "Forxiga",
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/dapagliflozin_forxiga.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "empagliflozin_jardiance",
+      "scientific_name_ar": "Empagliflozin",
+      "scientific_name_en": "Empagliflozin",
+      "trade_name_ar": "Jardiance",
+      "trade_name_en": "Jardiance",
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/empagliflozin_jardiance.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "canagliflozin_invokana",
+      "scientific_name_ar": "Canagliflozin",
+      "scientific_name_en": "Canagliflozin",
+      "trade_name_ar": "Invokana",
+      "trade_name_en": "Invokana",
+      "strengths": [
+        "100 mg",
+        "300 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/canagliflozin_invokana.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "pioglitazone_actos",
+      "scientific_name_ar": "Pioglitazone",
+      "scientific_name_en": "Pioglitazone",
+      "trade_name_ar": "Actos",
+      "trade_name_en": "Actos",
+      "strengths": [
+        "15 mg",
+        "30 mg",
+        "45 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/pioglitazone_actos.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "repaglinide_prandin",
+      "scientific_name_ar": "Repaglinide",
+      "scientific_name_en": "Repaglinide",
+      "trade_name_ar": "Prandin",
+      "trade_name_en": "Prandin",
+      "strengths": [
+        "0.5 mg",
+        "2 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/repaglinide_prandin.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "nateglinide_starlix",
+      "scientific_name_ar": "Nateglinide",
+      "scientific_name_en": "Nateglinide",
+      "trade_name_ar": "Starlix",
+      "trade_name_en": "Starlix",
+      "strengths": [
+        "60 mg",
+        "120 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/nateglinide_starlix.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "sitagliptin_januvia",
+      "scientific_name_ar": "Sitagliptin",
+      "scientific_name_en": "Sitagliptin",
+      "trade_name_ar": "Januvia",
+      "trade_name_en": "Januvia",
+      "strengths": [
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/sitagliptin_januvia.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "vildagliptin_galvus",
+      "scientific_name_ar": "Vildagliptin",
+      "scientific_name_en": "Vildagliptin",
+      "trade_name_ar": "Galvus",
+      "trade_name_en": "Galvus",
+      "strengths": [
+        "50 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/vildagliptin_galvus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "saxagliptin_onglyza",
+      "scientific_name_ar": "Saxagliptin",
+      "scientific_name_en": "Saxagliptin",
+      "trade_name_ar": "Onglyza",
+      "trade_name_en": "Onglyza",
+      "strengths": [
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/saxagliptin_onglyza.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "semaglutide_ozempic",
+      "scientific_name_ar": "Semaglutide",
+      "scientific_name_en": "Semaglutide",
+      "trade_name_ar": "Ozempic",
+      "trade_name_en": "Ozempic",
+      "strengths": [
+        "0.25 mg",
+        "0.5 mg",
+        "1 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/semaglutide_ozempic.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "liraglutide_victoza",
+      "scientific_name_ar": "Liraglutide",
+      "scientific_name_en": "Liraglutide",
+      "trade_name_ar": "Victoza",
+      "trade_name_en": "Victoza",
+      "strengths": [
+        "6 mg/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/liraglutide_victoza.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "sitagliptin_metformin_janumet",
+      "scientific_name_ar": "Sitagliptin + Metformin",
+      "scientific_name_en": "Sitagliptin + Metformin",
+      "trade_name_ar": "Janumet",
+      "trade_name_en": "Janumet",
+      "strengths": [
+        "50 mg/1000 mg",
+        "50 mg/500 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/sitagliptin_metformin_janumet.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "vildagliptin_metformin_galvus_met",
+      "scientific_name_ar": "Vildagliptin + Metformin",
+      "scientific_name_en": "Vildagliptin + Metformin",
+      "trade_name_ar": "Galvus Met",
+      "trade_name_en": "Galvus Met",
+      "strengths": [
+        "50 mg/1000 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/vildagliptin_metformin_galvus_met.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "empagliflozin_metformin_synjardy",
+      "scientific_name_ar": "Empagliflozin + Metformin",
+      "scientific_name_en": "Empagliflozin + Metformin",
+      "trade_name_ar": "Synjardy",
+      "trade_name_en": "Synjardy",
+      "strengths": [
+        "12.5 mg/1000 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/empagliflozin_metformin_synjardy.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_aspart_novorapid",
+      "scientific_name_ar": "Insulin Aspart",
+      "scientific_name_en": "Insulin Aspart",
+      "trade_name_ar": "NovoRapid",
+      "trade_name_en": "NovoRapid",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/insulin_aspart_novorapid.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_lispro_humalog",
+      "scientific_name_ar": "Insulin Lispro",
+      "scientific_name_en": "Insulin Lispro",
+      "trade_name_ar": "Humalog",
+      "trade_name_en": "Humalog",
+      "strengths": [
+        "100 units/mL",
+        "200 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/insulin_lispro_humalog.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_glulisine_apidra",
+      "scientific_name_ar": "Insulin Glulisine",
+      "scientific_name_en": "Insulin Glulisine",
+      "trade_name_ar": "Apidra",
+      "trade_name_en": "Apidra",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/insulin_glulisine_apidra.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "regular_insulin_actrapid",
+      "scientific_name_ar": "Regular Insulin",
+      "scientific_name_en": "Regular Insulin",
+      "trade_name_ar": "Actrapid",
+      "trade_name_en": "Actrapid",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/regular_insulin_actrapid.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "isophane_insulin_nph_nph",
+      "scientific_name_ar": "Isophane insulin (NPH)",
+      "scientific_name_en": "Isophane insulin (NPH)",
+      "trade_name_ar": "NPH",
+      "trade_name_en": "NPH",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/isophane_insulin_nph_nph.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_glargine_lantus",
+      "scientific_name_ar": "Insulin Glargine",
+      "scientific_name_en": "Insulin Glargine",
+      "trade_name_ar": "Lantus",
+      "trade_name_en": "Lantus",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/insulin_glargine_lantus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_detemir_levemir",
+      "scientific_name_ar": "Insulin Detemir",
+      "scientific_name_en": "Insulin Detemir",
+      "trade_name_ar": "Levemir",
+      "trade_name_en": "Levemir",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "pending/insulin_detemir_levemir.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_degludec_tresiba",
+      "scientific_name_ar": "Insulin Degludec",
+      "scientific_name_en": "Insulin Degludec",
+      "trade_name_ar": "Tresiba",
+      "trade_name_en": "Tresiba",
+      "strengths": [
+        "100 units/mL",
+        "200 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/insulin_degludec_tresiba.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "insulin_aspart_protamine_insulin_aspart_novomix30",
+      "scientific_name_ar": "Insulin Aspart Protamine + Insulin Aspart",
+      "scientific_name_en": "Insulin Aspart Protamine + Insulin Aspart",
+      "trade_name_ar": "NovoMix30",
+      "trade_name_en": "NovoMix30",
+      "strengths": [
+        "100 units/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/insulin_aspart_protamine_insulin_aspart_novomix30.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "saxagliptin_metformin_kombiglyze_xr",
+      "scientific_name_ar": "Saxagliptin + Metformin",
+      "scientific_name_en": "Saxagliptin + Metformin",
+      "trade_name_ar": "Kombiglyze XR",
+      "trade_name_en": "Kombiglyze XR",
+      "strengths": [
+        "2.5 mg/1000 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/saxagliptin_metformin_kombiglyze_xr.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "dapagliflozin_metformin_diaflozimet",
+      "scientific_name_ar": "Dapagliflozin + Metformin",
+      "scientific_name_en": "Dapagliflozin + Metformin",
+      "trade_name_ar": "Diaflozimet",
+      "trade_name_en": "Diaflozimet",
+      "strengths": [
+        "10 mg/500 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/dapagliflozin_metformin_diaflozimet.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "metformin_glibenclamide_glucovance",
+      "scientific_name_ar": "Metformin + Glibenclamide",
+      "scientific_name_en": "Metformin + Glibenclamide",
+      "trade_name_ar": "Glucovance",
+      "trade_name_en": "Glucovance",
+      "strengths": [
+        "500 mg/2.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السكر. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antidiabetic medicines list. Use only as prescribed.",
+      "image_file": "images/metformin_glibenclamide_glucovance.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السكر.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antidiabetics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antidiabetics"
+      ],
+      "primary_group_id": "antidiabetics"
+    },
+    {
+      "medicine_id": "warfarin_warfarin",
+      "scientific_name_ar": "Warfarin",
+      "scientific_name_en": "Warfarin",
+      "trade_name_ar": "Warfarin",
+      "trade_name_en": "Warfarin",
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "3 mg",
+        "4 mg",
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "images/warfarin_warfarin.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "clopidogrel_plavix",
+      "scientific_name_ar": "Clopidogrel",
+      "scientific_name_en": "Clopidogrel",
+      "trade_name_ar": "Plavix",
+      "trade_name_en": "Plavix",
+      "strengths": [
+        "75 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "images/clopidogrel_plavix.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "acetylsalicylic_acid_aspirin",
+      "scientific_name_ar": "Acetylsalicylic acid",
+      "scientific_name_en": "Acetylsalicylic acid",
+      "trade_name_ar": "Aspirin",
+      "trade_name_en": "Aspirin",
+      "strengths": [
+        "75 mg",
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "images/acetylsalicylic_acid_aspirin.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "enoxaparin_clexane",
+      "scientific_name_ar": "Enoxaparin",
+      "scientific_name_en": "Enoxaparin",
+      "trade_name_ar": "Clexane",
+      "trade_name_en": "Clexane",
+      "strengths": [
+        "2,000 IU (20 mg)/0.2 mL",
+        "4,000 IU (40 mg)/0.4 mL",
+        "6,000 IU (60 mg)/0.6 mL",
+        "8,000 IU (80 mg)/0.8 mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "pending/enoxaparin_clexane.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "apixaban_eliquis",
+      "scientific_name_ar": "Apixaban",
+      "scientific_name_en": "Apixaban",
+      "trade_name_ar": "Eliquis",
+      "trade_name_en": "Eliquis",
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "images/apixaban_eliquis.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "rivaroxaban_rovaxa",
+      "scientific_name_ar": "Rivaroxaban",
+      "scientific_name_en": "Rivaroxaban",
+      "trade_name_ar": "Rovaxa",
+      "trade_name_en": "Rovaxa",
+      "strengths": [
+        "10 mg",
+        "15 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "pending/rivaroxaban_rovaxa.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "ticagrelor_brilinta",
+      "scientific_name_ar": "Ticagrelor",
+      "scientific_name_en": "Ticagrelor",
+      "trade_name_ar": "Brilinta",
+      "trade_name_en": "Brilinta",
+      "strengths": [
+        "60 mg",
+        "90 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "images/ticagrelor_brilinta.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "dabigatran_pradaxa",
+      "scientific_name_ar": "Dabigatran",
+      "scientific_name_en": "Dabigatran",
+      "trade_name_ar": "Pradaxa",
+      "trade_name_en": "Pradaxa",
+      "strengths": [
+        "75 mg",
+        "110 mg",
+        "150 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "pending/dabigatran_pradaxa.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "heparin_heparin_leo",
+      "scientific_name_ar": "Heparin",
+      "scientific_name_en": "Heparin",
+      "trade_name_ar": "Heparin Leo",
+      "trade_name_en": "Heparin Leo",
+      "strengths": [
+        "1,000 IU/mL",
+        "5,000 IU/mL"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية السيولة. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antithrombotic medicines list. Use only as prescribed.",
+      "image_file": "pending/heparin_heparin_leo.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية السيولة.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antithrombotics",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antithrombotics"
+      ],
+      "primary_group_id": "antithrombotics"
+    },
+    {
+      "medicine_id": "digoxin_bristol",
+      "scientific_name_ar": "Digoxin",
+      "scientific_name_en": "Digoxin",
+      "trade_name_ar": "Bristol",
+      "trade_name_en": "Bristol",
+      "strengths": [
+        "62.5 micrograms",
+        "125 micrograms",
+        "250 micrograms"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "images/digoxin_bristol.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "sotalol_biogaran",
+      "scientific_name_ar": "Sotalol",
+      "scientific_name_en": "Sotalol",
+      "trade_name_ar": "Biogaran",
+      "trade_name_en": "Biogaran",
+      "strengths": [
+        "80 mg",
+        "160 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "images/sotalol_biogaran.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "isosorbide_dinitrate_isosorbide_dinitrate",
+      "scientific_name_ar": "Isosorbide Dinitrate",
+      "scientific_name_en": "Isosorbide Dinitrate",
+      "trade_name_ar": "Isosorbide Dinitrate",
+      "trade_name_en": "Isosorbide Dinitrate",
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "images/isosorbide_dinitrate_isosorbide_dinitrate.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "isosorbide_mononitrate_imdur",
+      "scientific_name_ar": "Isosorbide mononitrate",
+      "scientific_name_en": "Isosorbide mononitrate",
+      "trade_name_ar": "Imdur",
+      "trade_name_en": "Imdur",
+      "strengths": [
+        "30 mg",
+        "60 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "images/isosorbide_mononitrate_imdur.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "flecainide_flecainide",
+      "scientific_name_ar": "Flecainide",
+      "scientific_name_en": "Flecainide",
+      "trade_name_ar": "Flecainide",
+      "trade_name_en": "Flecainide",
+      "strengths": [
+        "50 mg",
+        "100 mg",
+        "150 mg",
+        "200 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "pending/flecainide_flecainide.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "amiodarone_cordarone",
+      "scientific_name_ar": "Amiodarone",
+      "scientific_name_en": "Amiodarone",
+      "trade_name_ar": "Cordarone",
+      "trade_name_en": "Cordarone",
+      "strengths": [
+        "100 mg",
+        "150 mg/3 mL",
+        "200 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية القلب. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved cardiovascular medicines list. Use only as prescribed.",
+      "image_file": "images/amiodarone_cordarone.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية القلب.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/cardiovascular",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "cardiovascular"
+      ],
+      "primary_group_id": "cardiovascular"
+    },
+    {
+      "medicine_id": "tamsulosin_omnic",
+      "scientific_name_ar": "Tamsulosin",
+      "scientific_name_en": "Tamsulosin",
+      "trade_name_ar": "Omnic",
+      "trade_name_en": "Omnic",
+      "strengths": [
+        "0.4 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/tamsulosin_omnic.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "alfuzosin_xatral",
+      "scientific_name_ar": "Alfuzosin",
+      "scientific_name_en": "Alfuzosin",
+      "trade_name_ar": "Xatral",
+      "trade_name_en": "Xatral",
+      "strengths": [
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/alfuzosin_xatral.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "silodosin_urorec",
+      "scientific_name_ar": "Silodosin",
+      "scientific_name_en": "Silodosin",
+      "trade_name_ar": "Urorec",
+      "trade_name_en": "Urorec",
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/silodosin_urorec.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "finasteride_proscar",
+      "scientific_name_ar": "Finasteride",
+      "scientific_name_en": "Finasteride",
+      "trade_name_ar": "Proscar",
+      "trade_name_en": "Proscar",
+      "strengths": [
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/finasteride_proscar.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "dutasteride_avodart",
+      "scientific_name_ar": "Dutasteride",
+      "scientific_name_en": "Dutasteride",
+      "trade_name_ar": "Avodart",
+      "trade_name_en": "Avodart",
+      "strengths": [
+        "0.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/dutasteride_avodart.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "serenoa_repens_saw_palmetto_extract_permixon",
+      "scientific_name_ar": "Serenoa repens (saw palmetto extract)",
+      "scientific_name_en": "Serenoa repens (saw palmetto extract)",
+      "trade_name_ar": "Permixon",
+      "trade_name_en": "Permixon",
+      "strengths": [
+        "160 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/serenoa_repens_saw_palmetto_extract_permixon.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "bicalutamide_casodex",
+      "scientific_name_ar": "Bicalutamide",
+      "scientific_name_en": "Bicalutamide",
+      "trade_name_ar": "Casodex",
+      "trade_name_en": "Casodex",
+      "strengths": [
+        "50 mg",
+        "150 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/bicalutamide_casodex.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "solifenacin_vesicare",
+      "scientific_name_ar": "Solifenacin",
+      "scientific_name_en": "Solifenacin",
+      "trade_name_ar": "Vesicare",
+      "trade_name_en": "Vesicare",
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/solifenacin_vesicare.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "oxybutynin_ditropan",
+      "scientific_name_ar": "Oxybutynin",
+      "scientific_name_en": "Oxybutynin",
+      "trade_name_ar": "Ditropan",
+      "trade_name_en": "Ditropan",
+      "strengths": [
+        "5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/oxybutynin_ditropan.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "trospium_chloride_spasmex",
+      "scientific_name_ar": "Trospium Chloride",
+      "scientific_name_en": "Trospium Chloride",
+      "trade_name_ar": "Spasmex",
+      "trade_name_en": "Spasmex",
+      "strengths": [
+        "15 mg",
+        "30 mg",
+        "45 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/trospium_chloride_spasmex.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "desmopressin_minirin_melt",
+      "scientific_name_ar": "Desmopressin",
+      "scientific_name_en": "Desmopressin",
+      "trade_name_ar": "Minirin Melt",
+      "trade_name_en": "Minirin Melt",
+      "strengths": [
+        "60 micrograms",
+        "120 micrograms",
+        "240 micrograms"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/desmopressin_minirin_melt.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "potassium_sodium_hydrogen_citrate_uralyt_u",
+      "scientific_name_ar": "Potassium Sodium Hydrogen Citrate",
+      "scientific_name_en": "Potassium Sodium Hydrogen Citrate",
+      "trade_name_ar": "Uralyt-U",
+      "trade_name_en": "Uralyt-U",
+      "strengths": [
+        "2.5 g"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/potassium_sodium_hydrogen_citrate_uralyt_u.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "allopurinol_zyloric",
+      "scientific_name_ar": "Allopurinol",
+      "scientific_name_en": "Allopurinol",
+      "trade_name_ar": "Zyloric",
+      "trade_name_en": "Zyloric",
+      "strengths": [
+        "100 mg",
+        "300 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "images/allopurinol_zyloric.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "sevelamer_carbonate_renvela",
+      "scientific_name_ar": "Sevelamer Carbonate",
+      "scientific_name_en": "Sevelamer Carbonate",
+      "trade_name_ar": "Renvela",
+      "trade_name_en": "Renvela",
+      "strengths": [
+        "800 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "pending/sevelamer_carbonate_renvela.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "sodium_zirconium_cyclosilicate_lokelma",
+      "scientific_name_ar": "Sodium Zirconium Cyclosilicate",
+      "scientific_name_en": "Sodium Zirconium Cyclosilicate",
+      "trade_name_ar": "Lokelma",
+      "trade_name_en": "Lokelma",
+      "strengths": [
+        "5 g",
+        "10 g"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الكلى. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved renal and urinary medicines list. Use only as prescribed.",
+      "image_file": "pending/sodium_zirconium_cyclosilicate_lokelma.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادوية الكلى.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/renal",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "renal"
+      ],
+      "primary_group_id": "renal"
+    },
+    {
+      "medicine_id": "amlodipine_amlodipine",
+      "scientific_name_ar": "Amlodipine",
+      "scientific_name_en": "Amlodipine",
+      "trade_name_ar": "Amlodipine",
+      "trade_name_en": "Amlodipine",
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/amlodipine_amlodipine.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "nifedipine_adalat",
+      "scientific_name_ar": "Nifedipine",
+      "scientific_name_en": "Nifedipine",
+      "trade_name_ar": "Adalat",
+      "trade_name_en": "Adalat",
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "30 mg",
+        "60 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/nifedipine_adalat.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "diltiazem_bi_tildiem",
+      "scientific_name_ar": "Diltiazem",
+      "scientific_name_en": "Diltiazem",
+      "trade_name_ar": "BI TILDIEM",
+      "trade_name_en": "BI TILDIEM",
+      "strengths": [
+        "60 mg",
+        "90 mg",
+        "120 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/diltiazem_bi_tildiem.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "verapamil_isoptin",
+      "scientific_name_ar": "Verapamil",
+      "scientific_name_en": "Verapamil",
+      "trade_name_ar": "Isoptin",
+      "trade_name_en": "Isoptin",
+      "strengths": [
+        "40 mg",
+        "80 mg",
+        "240 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/verapamil_isoptin.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "valsartan_diovan",
+      "scientific_name_ar": "Valsartan",
+      "scientific_name_en": "Valsartan",
+      "trade_name_ar": "Diovan",
+      "trade_name_en": "Diovan",
+      "strengths": [
+        "80 mg",
+        "160 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/valsartan_diovan.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "losartan_losart_fort",
+      "scientific_name_ar": "Losartan",
+      "scientific_name_en": "Losartan",
+      "trade_name_ar": "Losart fort",
+      "trade_name_en": "Losart fort",
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/losartan_losart_fort.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "candesartan_atacand",
+      "scientific_name_ar": "Candesartan",
+      "scientific_name_en": "Candesartan",
+      "trade_name_ar": "Atacand",
+      "trade_name_en": "Atacand",
+      "strengths": [
+        "4 mg",
+        "8 mg",
+        "16 mg",
+        "32 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/candesartan_atacand.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "telmisartan_micardis",
+      "scientific_name_ar": "Telmisartan",
+      "scientific_name_en": "Telmisartan",
+      "trade_name_ar": "Micardis",
+      "trade_name_en": "Micardis",
+      "strengths": [
+        "20 mg",
+        "40 mg",
+        "80 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/telmisartan_micardis.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "lisinopril_lisinopril",
+      "scientific_name_ar": "Lisinopril",
+      "scientific_name_en": "Lisinopril",
+      "trade_name_ar": "Lisinopril",
+      "trade_name_en": "Lisinopril",
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/lisinopril_lisinopril.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "enalapril_enalapril",
+      "scientific_name_ar": "Enalapril",
+      "scientific_name_en": "Enalapril",
+      "trade_name_ar": "Enalapril",
+      "trade_name_en": "Enalapril",
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/enalapril_enalapril.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "ramipril_ramipril",
+      "scientific_name_ar": "Ramipril",
+      "scientific_name_en": "Ramipril",
+      "trade_name_ar": "Ramipril",
+      "trade_name_en": "Ramipril",
+      "strengths": [
+        "1.25 mg",
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/ramipril_ramipril.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "captopril_captopril",
+      "scientific_name_ar": "Captopril",
+      "scientific_name_en": "Captopril",
+      "trade_name_ar": "Captopril",
+      "trade_name_en": "Captopril",
+      "strengths": [
+        "5 mg",
+        "25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/captopril_captopril.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "indapamide_natrilix",
+      "scientific_name_ar": "Indapamide",
+      "scientific_name_en": "Indapamide",
+      "trade_name_ar": "Natrilix",
+      "trade_name_en": "Natrilix",
+      "strengths": [
+        "1.5 mg",
+        "2.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/indapamide_natrilix.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "bisoprolol_concor",
+      "scientific_name_ar": "Bisoprolol",
+      "scientific_name_en": "Bisoprolol",
+      "trade_name_ar": "Concor",
+      "trade_name_en": "Concor",
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/bisoprolol_concor.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "atenolol_atenolol",
+      "scientific_name_ar": "Atenolol",
+      "scientific_name_en": "Atenolol",
+      "trade_name_ar": "Atenolol",
+      "trade_name_en": "Atenolol",
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/atenolol_atenolol.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "metoprolol_metoprolol",
+      "scientific_name_ar": "Metoprolol",
+      "scientific_name_en": "Metoprolol",
+      "trade_name_ar": "Metoprolol",
+      "trade_name_en": "Metoprolol",
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/metoprolol_metoprolol.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "carvedilol_dilatrend",
+      "scientific_name_ar": "Carvedilol",
+      "scientific_name_en": "Carvedilol",
+      "trade_name_ar": "Dilatrend",
+      "trade_name_en": "Dilatrend",
+      "strengths": [
+        "3.125 mg",
+        "6.25 mg",
+        "12.5 mg",
+        "25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/carvedilol_dilatrend.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "nebivolol_nebilet",
+      "scientific_name_ar": "Nebivolol",
+      "scientific_name_en": "Nebivolol",
+      "trade_name_ar": "Nebilet",
+      "trade_name_en": "Nebilet",
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/nebivolol_nebilet.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "spironolactone_spironolactone",
+      "scientific_name_ar": "Spironolactone",
+      "scientific_name_en": "Spironolactone",
+      "trade_name_ar": "Spironolactone",
+      "trade_name_en": "Spironolactone",
+      "strengths": [
+        "20 mg",
+        "25 mg",
+        "40 mg",
+        "100 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/spironolactone_spironolactone.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "hydrochlorothiazide_esidrex",
+      "scientific_name_ar": "Hydrochlorothiazide",
+      "scientific_name_en": "Hydrochlorothiazide",
+      "trade_name_ar": "ESIDREX",
+      "trade_name_en": "ESIDREX",
+      "strengths": [
+        "12.5 mg",
+        "25 mg",
+        "50 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/hydrochlorothiazide_esidrex.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "furosemide_furosemide",
+      "scientific_name_ar": "Furosemide",
+      "scientific_name_en": "Furosemide",
+      "trade_name_ar": "Furosemide",
+      "trade_name_en": "Furosemide",
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/furosemide_furosemide.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "doxazosin_cardura",
+      "scientific_name_ar": "Doxazosin",
+      "scientific_name_en": "Doxazosin",
+      "trade_name_ar": "Cardura",
+      "trade_name_en": "Cardura",
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "4 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/doxazosin_cardura.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "methyldopa_aldomet",
+      "scientific_name_ar": "Methyldopa",
+      "scientific_name_en": "Methyldopa",
+      "trade_name_ar": "Aldomet",
+      "trade_name_en": "Aldomet",
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/methyldopa_aldomet.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "telmisartan_hydrochlorothiazide_micardisplus",
+      "scientific_name_ar": "Telmisartan + Hydrochlorothiazide",
+      "scientific_name_en": "Telmisartan + Hydrochlorothiazide",
+      "trade_name_ar": "MicardisPlus",
+      "trade_name_en": "MicardisPlus",
+      "strengths": [
+        "80 mg/25 mg",
+        "40 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/telmisartan_hydrochlorothiazide_micardisplus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "valsartan_hydrochlorothiazide_arbiten_plus",
+      "scientific_name_ar": "Valsartan + Hydrochlorothiazide",
+      "scientific_name_en": "Valsartan + Hydrochlorothiazide",
+      "trade_name_ar": "ARBITEN PLUS",
+      "trade_name_en": "ARBITEN PLUS",
+      "strengths": [
+        "80 mg/12.5 mg",
+        "160 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/valsartan_hydrochlorothiazide_arbiten_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "valsartan_amlodipine_hydrochlorothiazide_angiosar",
+      "scientific_name_ar": "Valsartan + Amlodipine + Hydrochlorothiazide",
+      "scientific_name_en": "Valsartan + Amlodipine + Hydrochlorothiazide",
+      "trade_name_ar": "Angiosar",
+      "trade_name_en": "Angiosar",
+      "strengths": [
+        "160 mg/5 mg/12.5 mg",
+        "160 mg/10 mg/12.5 mg",
+        "160 mg/5 mg/25 mg",
+        "320 mg/10 mg/25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/valsartan_amlodipine_hydrochlorothiazide_angiosar.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "amlodipine_valsartan_exforge",
+      "scientific_name_ar": "Amlodipine + Valsartan",
+      "scientific_name_en": "Amlodipine + Valsartan",
+      "trade_name_ar": "Exforge",
+      "trade_name_en": "Exforge",
+      "strengths": [
+        "5 mg/80 mg",
+        "10 mg/160 mg",
+        "5 mg/160 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/amlodipine_valsartan_exforge.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "candesartan_hydrochlorothiazide_atacand_plus",
+      "scientific_name_ar": "Candesartan + Hydrochlorothiazide",
+      "scientific_name_en": "Candesartan + Hydrochlorothiazide",
+      "trade_name_ar": "Atacand Plus",
+      "trade_name_en": "Atacand Plus",
+      "strengths": [
+        "32 mg/12.5 mg",
+        "32 mg/25 mg",
+        "16 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/candesartan_hydrochlorothiazide_atacand_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "irbesartan_hydrochlorothiazide_co_aprovel",
+      "scientific_name_ar": "Irbesartan + Hydrochlorothiazide",
+      "scientific_name_en": "Irbesartan + Hydrochlorothiazide",
+      "trade_name_ar": "Co Aprovel",
+      "trade_name_en": "Co Aprovel",
+      "strengths": [
+        "300 mg/25 mg",
+        "150 mg/12.5 mg",
+        "300 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/irbesartan_hydrochlorothiazide_co_aprovel.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "candesartan_hydrochlorothiazide_plopress_plus",
+      "scientific_name_ar": "Candesartan + Hydrochlorothiazide",
+      "scientific_name_en": "Candesartan + Hydrochlorothiazide",
+      "trade_name_ar": "Plopress Plus",
+      "trade_name_en": "Plopress Plus",
+      "strengths": [
+        "8 mg/12.5 mg",
+        "16 mg/12.5 mg",
+        "32 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "pending/candesartan_hydrochlorothiazide_plopress_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "irbesartan_amlodipine_aproft",
+      "scientific_name_ar": "Irbesartan + Amlodipine",
+      "scientific_name_en": "Irbesartan + Amlodipine",
+      "trade_name_ar": "Aproft",
+      "trade_name_en": "Aproft",
+      "strengths": [
+        "300 mg/10 mg",
+        "300 mg/5 mg",
+        "150 mg/5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "pending/irbesartan_amlodipine_aproft.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "olmesartan_amlodipine_sevikar",
+      "scientific_name_ar": "Olmesartan + Amlodipine",
+      "scientific_name_en": "Olmesartan + Amlodipine",
+      "trade_name_ar": "Sevikar",
+      "trade_name_en": "Sevikar",
+      "strengths": [
+        "20 mg/5 mg",
+        "40 mg/5 mg",
+        "20 mg/10 mg",
+        "40 mg/10 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/olmesartan_amlodipine_sevikar.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "amiloride_hydrochlorothiazide_moduretic",
+      "scientific_name_ar": "Amiloride + Hydrochlorothiazide",
+      "scientific_name_en": "Amiloride + Hydrochlorothiazide",
+      "trade_name_ar": "Moduretic",
+      "trade_name_en": "Moduretic",
+      "strengths": [
+        "5 mg/50 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/amiloride_hydrochlorothiazide_moduretic.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "bisoprolol_hydrochlorothiazide_concor_plus",
+      "scientific_name_ar": "Bisoprolol + Hydrochlorothiazide",
+      "scientific_name_en": "Bisoprolol + Hydrochlorothiazide",
+      "trade_name_ar": "Concor Plus",
+      "trade_name_en": "Concor Plus",
+      "strengths": [
+        "10 mg/25 mg",
+        "5 mg/12.5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/bisoprolol_hydrochlorothiazide_concor_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "nebivolol_hydrochlorothiazide_nebilet_plus",
+      "scientific_name_ar": "Nebivolol + Hydrochlorothiazide",
+      "scientific_name_en": "Nebivolol + Hydrochlorothiazide",
+      "trade_name_ar": "NEBILET PLUS",
+      "trade_name_en": "NEBILET PLUS",
+      "strengths": [
+        "5 mg/12.5 mg",
+        "5 mg/25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "pending/nebivolol_hydrochlorothiazide_nebilet_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pending",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "indapamide_amlodipine_natrixam",
+      "scientific_name_ar": "Indapamide + Amlodipine",
+      "scientific_name_en": "Indapamide + Amlodipine",
+      "trade_name_ar": "Natrixam",
+      "trade_name_en": "Natrixam",
+      "strengths": [
+        "1.5 mg/10 mg",
+        "1.5 mg/5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/indapamide_amlodipine_natrixam.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "perindopril_indapamide_coversyl_plus",
+      "scientific_name_ar": "Perindopril + Indapamide",
+      "scientific_name_en": "Perindopril + Indapamide",
+      "trade_name_ar": "Coversyl Plus",
+      "trade_name_en": "Coversyl Plus",
+      "strengths": [
+        "10 mg/2.5 mg",
+        "5 mg/1.25 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/perindopril_indapamide_coversyl_plus.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    },
+    {
+      "medicine_id": "perindopril_amlodipine_coveram",
+      "scientific_name_ar": "Perindopril + Amlodipine",
+      "scientific_name_en": "Perindopril + Amlodipine",
+      "trade_name_ar": "Coveram",
+      "trade_name_en": "Coveram",
+      "strengths": [
+        "10 mg/10 mg",
+        "5 mg/10 mg",
+        "10 mg/5 mg",
+        "5 mg/5 mg"
+      ],
+      "dosage_form_ar": "غير محدد في قائمة الصيدلي",
+      "dosage_form_en": "Not specified in pharmacist list",
+      "description_ar": "دواء معتمد من قائمة الصيدلي ضمن أدوية الضغط. يُستخدم حسب الوصفة الطبية فقط.",
+      "description_en": "Medicine from the pharmacist-approved antihypertensive medicines list. Use only as prescribed.",
+      "image_file": "images/perindopril_amlodipine_coveram.webp",
+      "source_name": "Pharmacist-approved spreadsheet: ادويه الضغط.xlsx",
+      "source_url": "local://pharmacist-approved/2026-08-30/antihypertensives",
+      "review_status": "approved",
+      "reviewed_by": "Pharmacist-provided list",
+      "reviewed_at": "2026-08-30",
+      "image_permission_ref": "pharmacist-supplied-to-project-owner-2026-09-02",
+      "group_ids": [
+        "antihypertensives"
+      ],
+      "primary_group_id": "antihypertensives"
+    }
+  ]
+}

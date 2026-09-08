@@ -1,0 +1,1763 @@
+[
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Atorvastatin",
+    "raw_trade_name": "Tahor",
+    "raw_strengths": "10mg ,20mg ,40mg ,80mg",
+    "normalized_scientific_name": "Atorvastatin",
+    "normalized_trade_name": "Tahor",
+    "normalized_strengths": [
+      "10 mg",
+      "20 mg",
+      "40 mg",
+      "80 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Rosuvastatin",
+    "raw_trade_name": "Crestor",
+    "raw_strengths": "10mg, 20mg,40mg",
+    "normalized_scientific_name": "Rosuvastatin",
+    "normalized_trade_name": "Crestor",
+    "normalized_strengths": [
+      "10 mg",
+      "20 mg",
+      "40 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Simvastatin",
+    "raw_trade_name": "Zocor",
+    "raw_strengths": "20mg,40mg",
+    "normalized_scientific_name": "Simvastatin",
+    "normalized_trade_name": "Zocor",
+    "normalized_strengths": [
+      "20 mg",
+      "40 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Fenofibrate",
+    "raw_trade_name": "Lipanthyl",
+    "raw_strengths": "160mg , 300mg",
+    "normalized_scientific_name": "Fenofibrate",
+    "normalized_trade_name": "Lipanthyl",
+    "normalized_strengths": [
+      "160 mg",
+      "300 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Gemfibrozil",
+    "raw_trade_name": "Lopid",
+    "raw_strengths": "600mg",
+    "normalized_scientific_name": "Gemfibrozil",
+    "normalized_trade_name": "Lopid",
+    "normalized_strengths": [
+      "600 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Ezetimibe",
+    "raw_trade_name": "Zetia",
+    "raw_strengths": "10mg",
+    "normalized_scientific_name": "Ezetimibe",
+    "normalized_trade_name": "Zetia",
+    "normalized_strengths": [
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Atorvastatin +Ezetimibe",
+    "raw_trade_name": "Atoreza",
+    "raw_strengths": "10/10mg ,10/20mg,10/40mg",
+    "normalized_scientific_name": "Atorvastatin + Ezetimibe",
+    "normalized_trade_name": "Atoreza",
+    "normalized_strengths": [
+      "10 mg/10 mg",
+      "10 mg/20 mg",
+      "10 mg/40 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Rosuvastatin + Ezetimibe",
+    "raw_trade_name": "Larosuzet",
+    "raw_strengths": "20mg / 10mg ,40mg/10mg",
+    "normalized_scientific_name": "Rosuvastatin + Ezetimibe",
+    "normalized_trade_name": "Larosuzet",
+    "normalized_strengths": [
+      "20 mg/10 mg",
+      "40 mg/10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "cholestyramine",
+    "raw_trade_name": "Questran",
+    "raw_strengths": "4g",
+    "normalized_scientific_name": "Cholestyramine",
+    "normalized_trade_name": "Questran",
+    "normalized_strengths": [
+      "4 g"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الدهون.xlsx",
+    "group_id": "lipid_lowering",
+    "raw_scientific_name": "Omega-3-acid ethyl esters",
+    "raw_trade_name": "omega 3",
+    "raw_strengths": "كبسولات جيلاتينيه",
+    "normalized_scientific_name": "Omega-3-acid ethyl esters",
+    "normalized_trade_name": "omega 3",
+    "normalized_strengths": [
+      "كبسولاتجيلاتينيه"
+    ],
+    "status": "held_for_clarification",
+    "note": "لا توجد قيمة تركيز رقمية؛ المذكور هيئة كبسولات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Metformin",
+    "raw_trade_name": "Metformin",
+    "raw_strengths": "500mg , 850mg , 1000mg",
+    "normalized_scientific_name": "Metformin",
+    "normalized_trade_name": "Metformin",
+    "normalized_strengths": [
+      "500 mg",
+      "850 mg",
+      "1000 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Metformin",
+    "raw_trade_name": "Glucophage XR",
+    "raw_strengths": "500mg, 750mg , 1000mg",
+    "normalized_scientific_name": "Metformin",
+    "normalized_trade_name": "Glucophage XR",
+    "normalized_strengths": [
+      "500 mg",
+      "750 mg",
+      "1000 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Glimepiride",
+    "raw_trade_name": "Amaryl",
+    "raw_strengths": "1mg, 2mg , 3mg , 4mg ,6mg",
+    "normalized_scientific_name": "Glimepiride",
+    "normalized_trade_name": "Amaryl",
+    "normalized_strengths": [
+      "1 mg",
+      "2 mg",
+      "3 mg",
+      "4 mg",
+      "6 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Gliclazide",
+    "raw_trade_name": "Diamicron MR",
+    "raw_strengths": "30mg , 60 mg",
+    "normalized_scientific_name": "Gliclazide",
+    "normalized_trade_name": "Diamicron MR",
+    "normalized_strengths": [
+      "30 mg",
+      "60 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Glibenclamide (Glyburide)",
+    "raw_trade_name": "Doanil",
+    "raw_strengths": "2.5mg , 5mg",
+    "normalized_scientific_name": "Glibenclamide (Glyburide)",
+    "normalized_trade_name": "Daonil",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Dapagliflozin",
+    "raw_trade_name": "Forxiga",
+    "raw_strengths": "5mg , 10mg",
+    "normalized_scientific_name": "Dapagliflozin",
+    "normalized_trade_name": "Forxiga",
+    "normalized_strengths": [
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Empagliflozin",
+    "raw_trade_name": "Jardiance",
+    "raw_strengths": "10mg , 25mg",
+    "normalized_scientific_name": "Empagliflozin",
+    "normalized_trade_name": "Jardiance",
+    "normalized_strengths": [
+      "10 mg",
+      "25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Canagliflozin",
+    "raw_trade_name": "Invokana",
+    "raw_strengths": "100mg , 300mg",
+    "normalized_scientific_name": "Canagliflozin",
+    "normalized_trade_name": "Invokana",
+    "normalized_strengths": [
+      "100 mg",
+      "300 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Pioglitazone",
+    "raw_trade_name": "Actos",
+    "raw_strengths": "15mg , 30mg, 45mg",
+    "normalized_scientific_name": "Pioglitazone",
+    "normalized_trade_name": "Actos",
+    "normalized_strengths": [
+      "15 mg",
+      "30 mg",
+      "45 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Repaglinide",
+    "raw_trade_name": "prandin",
+    "raw_strengths": "0,5mg , 2mg",
+    "normalized_scientific_name": "Repaglinide",
+    "normalized_trade_name": "Prandin",
+    "normalized_strengths": [
+      "0.5 mg",
+      "2 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Nateglinide",
+    "raw_trade_name": "Starlix",
+    "raw_strengths": "60mg , 120mg",
+    "normalized_scientific_name": "Nateglinide",
+    "normalized_trade_name": "Starlix",
+    "normalized_strengths": [
+      "60 mg",
+      "120 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Sitagliptin",
+    "raw_trade_name": "Januvia",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Sitagliptin",
+    "normalized_trade_name": "Januvia",
+    "normalized_strengths": [
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Vildagliptin",
+    "raw_trade_name": "Galvus",
+    "raw_strengths": "50mg",
+    "normalized_scientific_name": "Vildagliptin",
+    "normalized_trade_name": "Galvus",
+    "normalized_strengths": [
+      "50 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Saxagliptin",
+    "raw_trade_name": "Onglyza",
+    "raw_strengths": "5mg",
+    "normalized_scientific_name": "Saxagliptin",
+    "normalized_trade_name": "Onglyza",
+    "normalized_strengths": [
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Semaglutide",
+    "raw_trade_name": "Ozempic",
+    "raw_strengths": "0.25mg, 0.5mg , 1mg",
+    "normalized_scientific_name": "Semaglutide",
+    "normalized_trade_name": "Ozempic",
+    "normalized_strengths": [
+      "0.25 mg",
+      "0.5 mg",
+      "1 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Liraglutide",
+    "raw_trade_name": "Victoza",
+    "raw_strengths": "6mg",
+    "normalized_scientific_name": "Liraglutide",
+    "normalized_trade_name": "Victoza",
+    "normalized_strengths": [
+      "6 mg/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "اكتملت الوحدة إلى mg/mL بدلاً من mg فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Sitagliptin + Metformin",
+    "raw_trade_name": "Janumet",
+    "raw_strengths": "50/1000mg , 50/500mg",
+    "normalized_scientific_name": "Sitagliptin + Metformin",
+    "normalized_trade_name": "Janumet",
+    "normalized_strengths": [
+      "50 mg/1000 mg",
+      "50 mg/500 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Vildagliptin + Metformin",
+    "raw_trade_name": "Galvus Met",
+    "raw_strengths": "50/1000mg",
+    "normalized_scientific_name": "Vildagliptin + Metformin",
+    "normalized_trade_name": "Galvus Met",
+    "normalized_strengths": [
+      "50 mg/1000 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Impagliflozin + Metformin",
+    "raw_trade_name": "Synjardy",
+    "raw_strengths": "12.5mg/1000mg",
+    "normalized_scientific_name": "Empagliflozin + Metformin",
+    "normalized_trade_name": "Synjardy",
+    "normalized_strengths": [
+      "12.5 mg/1000 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "صُحح تهجئة Empagliflozin."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Aspart",
+    "raw_trade_name": "NovoRapid",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Insulin Aspart",
+    "normalized_trade_name": "NovoRapid",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Lispro",
+    "raw_trade_name": "Humalog",
+    "raw_strengths": "100mg, 200mg",
+    "normalized_scientific_name": "Insulin Lispro",
+    "normalized_trade_name": "Humalog",
+    "normalized_strengths": [
+      "100 units/mL",
+      "200 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Glulisine",
+    "raw_trade_name": "Apidra",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Insulin Glulisine",
+    "normalized_trade_name": "Apidra",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Regular Insulin",
+    "raw_trade_name": "Actrapid",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Regular Insulin",
+    "normalized_trade_name": "Actrapid",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Intermediate-Acting Insulin",
+    "raw_trade_name": "NPH",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Isophane insulin (NPH)",
+    "normalized_trade_name": "NPH",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "وُحد الاسم العلمي وصُححت وحدة الإنسولين."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Glargine",
+    "raw_trade_name": "Lantus",
+    "raw_strengths": "100mg,300mg",
+    "normalized_scientific_name": "Insulin Glargine",
+    "normalized_trade_name": "Lantus",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت الوحدة وحُذف 300 units/mL لأنه يخص منتجاً تجارياً آخر، وليس Lantus."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Detemir",
+    "raw_trade_name": "Levemir",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Insulin Detemir",
+    "normalized_trade_name": "Levemir",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Degludec",
+    "raw_trade_name": "Tresiba",
+    "raw_strengths": "100mg ,200mg",
+    "normalized_scientific_name": "Insulin Degludec",
+    "normalized_trade_name": "Tresiba",
+    "normalized_strengths": [
+      "100 units/mL",
+      "200 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Insulin Aspart Protamine +Insulin Aspart",
+    "raw_trade_name": "NovoMix30",
+    "raw_strengths": "100mg",
+    "normalized_scientific_name": "Insulin Aspart Protamine + Insulin Aspart",
+    "normalized_trade_name": "NovoMix30",
+    "normalized_strengths": [
+      "100 units/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة الإنسولين من mg إلى units/mL."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Saxagliptin + Metformin",
+    "raw_trade_name": "Kombiglyze XR",
+    "raw_strengths": "2.5mg/1000mg",
+    "normalized_scientific_name": "Saxagliptin + Metformin",
+    "normalized_trade_name": "Kombiglyze XR",
+    "normalized_strengths": [
+      "2.5 mg/1000 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Dapagliflozin + Metformin",
+    "raw_trade_name": "Diaflozimet",
+    "raw_strengths": "10mg/500mg",
+    "normalized_scientific_name": "Dapagliflozin + Metformin",
+    "normalized_trade_name": "Diaflozimet",
+    "normalized_strengths": [
+      "10 mg/500 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السكر.xlsx",
+    "group_id": "antidiabetics",
+    "raw_scientific_name": "Metformin + Glibenclamide",
+    "raw_trade_name": "Glucovance",
+    "raw_strengths": "500mg/ 2.5mg",
+    "normalized_scientific_name": "Metformin + Glibenclamide",
+    "normalized_trade_name": "Glucovance",
+    "normalized_strengths": [
+      "500 mg/2.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Warfarin",
+    "raw_trade_name": "Warfarin",
+    "raw_strengths": "1mg,2mg,3mg,4mg,5mg",
+    "normalized_scientific_name": "Warfarin",
+    "normalized_trade_name": "Warfarin",
+    "normalized_strengths": [
+      "1 mg",
+      "2 mg",
+      "3 mg",
+      "4 mg",
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Clopidogrel",
+    "raw_trade_name": "Plavix",
+    "raw_strengths": "75mg",
+    "normalized_scientific_name": "Clopidogrel",
+    "normalized_trade_name": "Plavix",
+    "normalized_strengths": [
+      "75 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Acetylsalicylic acid",
+    "raw_trade_name": "Aspirin",
+    "raw_strengths": "75mg, 100mg",
+    "normalized_scientific_name": "Acetylsalicylic acid",
+    "normalized_trade_name": "Aspirin",
+    "normalized_strengths": [
+      "75 mg",
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Enoxaparin",
+    "raw_trade_name": "Clexane",
+    "raw_strengths": "2000mg, 4000mg, 6000mg,8000mg",
+    "normalized_scientific_name": "Enoxaparin",
+    "normalized_trade_name": "Clexane",
+    "normalized_strengths": [
+      "2,000 IU (20 mg)/0.2 mL",
+      "4,000 IU (40 mg)/0.4 mL",
+      "6,000 IU (60 mg)/0.6 mL",
+      "8,000 IU (80 mg)/0.8 mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت الوحدة وأضيفت مكافئات enoxaparin الرسمية."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Apixaban",
+    "raw_trade_name": "Eliquis",
+    "raw_strengths": "2.5mg ,5mg, 10mg",
+    "normalized_scientific_name": "Apixaban",
+    "normalized_trade_name": "Eliquis",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "حُذف 10 mg لأنه جرعة علاجية من قرصين 5 mg وليس تركيز قرص."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Rivaroxaban",
+    "raw_trade_name": "Rovaxa",
+    "raw_strengths": "10mg, 15mg",
+    "normalized_scientific_name": "Rivaroxaban",
+    "normalized_trade_name": "Rovaxa",
+    "normalized_strengths": [
+      "10 mg",
+      "15 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Ticagrelor",
+    "raw_trade_name": "Brilinta",
+    "raw_strengths": "60mg, 90mg",
+    "normalized_scientific_name": "Ticagrelor",
+    "normalized_trade_name": "Brilinta",
+    "normalized_strengths": [
+      "60 mg",
+      "90 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Nadroparin Calcium",
+    "raw_trade_name": "Fraxaparine",
+    "raw_strengths": "0.3mg,0.6mg",
+    "normalized_scientific_name": "Nadroparin Calcium",
+    "normalized_trade_name": "Fraxaparine",
+    "normalized_strengths": [
+      "0.3 mg",
+      "0.6 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "القيم المذكورة أحجام بالـmL على الأرجح ولا تحدد قوة anti-Xa بدقة."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Dabigatran",
+    "raw_trade_name": "Pradaxa",
+    "raw_strengths": "75mg,110mg, 150mg",
+    "normalized_scientific_name": "Dabigatran",
+    "normalized_trade_name": "Pradaxa",
+    "normalized_strengths": [
+      "75 mg",
+      "110 mg",
+      "150 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية السيولة.xlsx",
+    "group_id": "antithrombotics",
+    "raw_scientific_name": "Heparin",
+    "raw_trade_name": "Heparin Leo",
+    "raw_strengths": "1000mg, 5000mg",
+    "normalized_scientific_name": "Heparin",
+    "normalized_trade_name": "Heparin Leo",
+    "normalized_strengths": [
+      "1,000 IU/mL",
+      "5,000 IU/mL"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت الوحدة من mg إلى IU/mL."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Digoxin",
+    "raw_trade_name": "Bristol",
+    "raw_strengths": "62mg , 125mg , 250mg",
+    "normalized_scientific_name": "Digoxin",
+    "normalized_trade_name": "Bristol",
+    "normalized_strengths": [
+      "62.5 micrograms",
+      "125 micrograms",
+      "250 micrograms"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت وحدة Digoxin من mg إلى micrograms وأُكمل تركيز 62.5."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Biogaran",
+    "raw_trade_name": "Sotalol",
+    "raw_strengths": "80mg , 160mg",
+    "normalized_scientific_name": "Sotalol",
+    "normalized_trade_name": "Biogaran",
+    "normalized_strengths": [
+      "80 mg",
+      "160 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "عُكس موضع الاسم العلمي والتجاري كما ظهر في الملف."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Isosorbide Dinitrate",
+    "raw_trade_name": "Isosorbide Dinitrate",
+    "raw_strengths": "10mg , 20mg , 40mg",
+    "normalized_scientific_name": "Isosorbide Dinitrate",
+    "normalized_trade_name": "Isosorbide Dinitrate",
+    "normalized_strengths": [
+      "10 mg",
+      "20 mg",
+      "40 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Isosorbide-mononitrate",
+    "raw_trade_name": "Imdur",
+    "raw_strengths": "30mg , 60mg",
+    "normalized_scientific_name": "Isosorbide mononitrate",
+    "normalized_trade_name": "Imdur",
+    "normalized_strengths": [
+      "30 mg",
+      "60 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Flecainide",
+    "raw_trade_name": "Flecainide",
+    "raw_strengths": "50mg , 100mg , 150mg , 200mg",
+    "normalized_scientific_name": "Flecainide",
+    "normalized_trade_name": "Flecainide",
+    "normalized_strengths": [
+      "50 mg",
+      "100 mg",
+      "150 mg",
+      "200 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية القلب.xlsx",
+    "group_id": "cardiovascular",
+    "raw_scientific_name": "Amiodarone",
+    "raw_trade_name": "Cordarone",
+    "raw_strengths": "100mg , 150mg/3mg , 200mg",
+    "normalized_scientific_name": "Amiodarone",
+    "normalized_trade_name": "Cordarone",
+    "normalized_strengths": [
+      "100 mg",
+      "150 mg/3 mL",
+      "200 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت 150mg/3mg إلى 150mg/3mL."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Tamsulosin",
+    "raw_trade_name": "Omnic",
+    "raw_strengths": "0.4mg",
+    "normalized_scientific_name": "Tamsulosin",
+    "normalized_trade_name": "Omnic",
+    "normalized_strengths": [
+      "0.4 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Alfuzosin",
+    "raw_trade_name": "Xatral",
+    "raw_strengths": "10mg",
+    "normalized_scientific_name": "Alfuzosin",
+    "normalized_trade_name": "Xatral",
+    "normalized_strengths": [
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Silodosin",
+    "raw_trade_name": "Urorec",
+    "raw_strengths": "4mg , 8mg",
+    "normalized_scientific_name": "Silodosin",
+    "normalized_trade_name": "Urorec",
+    "normalized_strengths": [
+      "4 mg",
+      "8 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Finasteride",
+    "raw_trade_name": "proscar",
+    "raw_strengths": "5mg",
+    "normalized_scientific_name": "Finasteride",
+    "normalized_trade_name": "Proscar",
+    "normalized_strengths": [
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Dutasteride",
+    "raw_trade_name": "Avodart",
+    "raw_strengths": "0.5mg",
+    "normalized_scientific_name": "Dutasteride",
+    "normalized_trade_name": "Avodart",
+    "normalized_strengths": [
+      "0.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Serenoa Repens (saw Palmetto Extract )",
+    "raw_trade_name": "Permixon",
+    "raw_strengths": "160 mg",
+    "normalized_scientific_name": "Serenoa repens (saw palmetto extract)",
+    "normalized_trade_name": "Permixon",
+    "normalized_strengths": [
+      "160 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Bicalutamide",
+    "raw_trade_name": "Casodex",
+    "raw_strengths": "50mg , 150mg",
+    "normalized_scientific_name": "Bicalutamide",
+    "normalized_trade_name": "Casodex",
+    "normalized_strengths": [
+      "50 mg",
+      "150 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Solifenacin",
+    "raw_trade_name": "Vesicare",
+    "raw_strengths": "5mg , 1-mg",
+    "normalized_scientific_name": "Solifenacin",
+    "normalized_trade_name": "Vesicare",
+    "normalized_strengths": [
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "صُحح الخطأ المطبعي 1-mg إلى 10 mg."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Oxybutynin",
+    "raw_trade_name": "Ditropan",
+    "raw_strengths": "5mg",
+    "normalized_scientific_name": "Oxybutynin",
+    "normalized_trade_name": "Ditropan",
+    "normalized_strengths": [
+      "5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Trospium Chloride",
+    "raw_trade_name": "Spasmex",
+    "raw_strengths": "15mg , 30mg , 45mg",
+    "normalized_scientific_name": "Trospium Chloride",
+    "normalized_trade_name": "Spasmex",
+    "normalized_strengths": [
+      "15 mg",
+      "30 mg",
+      "45 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Desmopressin",
+    "raw_trade_name": "Minirin Melt",
+    "raw_strengths": "60mcg , 240mg ,140mcg",
+    "normalized_scientific_name": "Desmopressin",
+    "normalized_trade_name": "Minirin Melt",
+    "normalized_strengths": [
+      "60 micrograms",
+      "120 micrograms",
+      "240 micrograms"
+    ],
+    "status": "approved_for_import",
+    "note": "صُححت الوحدات والقيمة 140 إلى تركيزات الأقراص الذائبة المعروفة."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Pinene + Camphene + Cineol + Borneol",
+    "raw_trade_name": "Urinex",
+    "raw_strengths": "كبسولات جيلاتينية",
+    "normalized_scientific_name": "Pinene + Camphene + Cineol + Borneol",
+    "normalized_trade_name": "Urinex",
+    "normalized_strengths": [
+      "كبسولاتجيلاتينية"
+    ],
+    "status": "held_for_clarification",
+    "note": "لا توجد قيمة تركيز رقمية؛ المذكور هيئة كبسولات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Haloperidol + Piperazine + Hexamine /Halfa Bar",
+    "raw_trade_name": "Proximol",
+    "raw_strengths": "60mg",
+    "normalized_scientific_name": "Haloperidol + Piperazine + Hexamine + Halfa Bar",
+    "normalized_trade_name": "Proximol",
+    "normalized_strengths": [
+      "60 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "تركيب المادة العلمية في الصف ملتبس ويحتوي Haloperidol على الأرجح كخطأ كتابي."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Phenazopyridine / Antiseptic combinations",
+    "raw_trade_name": "Urisept",
+    "raw_strengths": "100mg , 200mg",
+    "normalized_scientific_name": "Phenazopyridine + Antiseptic combinations",
+    "normalized_trade_name": "Urisept",
+    "normalized_strengths": [
+      "100 mg",
+      "200 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "المادة العلمية مكتوبة كتركيبات مطهرة غير محددة، فلا يمكن ربط التركيز بمكونات دقيقة."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Potassium Sodium Hydrogen Citrate",
+    "raw_trade_name": "Uralyt-U",
+    "raw_strengths": "فوار 2.5g",
+    "normalized_scientific_name": "Potassium Sodium Hydrogen Citrate",
+    "normalized_trade_name": "Uralyt-U",
+    "normalized_strengths": [
+      "2.5 g"
+    ],
+    "status": "approved_for_import",
+    "note": "فُصلت هيئة فوار عن قيمة التركيز."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Allopurinol",
+    "raw_trade_name": "Zyloric",
+    "raw_strengths": "100mg , 300mg",
+    "normalized_scientific_name": "Allopurinol",
+    "normalized_trade_name": "Zyloric",
+    "normalized_strengths": [
+      "100 mg",
+      "300 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Sevelamer Carbonate",
+    "raw_trade_name": "Renvela",
+    "raw_strengths": "800mg",
+    "normalized_scientific_name": "Sevelamer Carbonate",
+    "normalized_trade_name": "Renvela",
+    "normalized_strengths": [
+      "800 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Sodium Zirconium Cyclosilicate",
+    "raw_trade_name": "Lokelma",
+    "raw_strengths": "أكياس بودرة 5 g ، 10 g",
+    "normalized_scientific_name": "Sodium Zirconium Cyclosilicate",
+    "normalized_trade_name": "Lokelma",
+    "normalized_strengths": [
+      "5 g",
+      "10 g"
+    ],
+    "status": "approved_for_import",
+    "note": "فُصلت هيئة الأكياس عن قيم التركيز."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Support Supplements",
+    "raw_trade_name": "PROSTA",
+    "raw_strengths": "625mg",
+    "normalized_scientific_name": "Support Supplements",
+    "normalized_trade_name": "PROSTA",
+    "normalized_strengths": [
+      "625 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "المادة العلمية مكتوبة Support Supplements فقط دون مكونات محددة."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Support Supplements",
+    "raw_trade_name": "Prostenal",
+    "raw_strengths": "320mg",
+    "normalized_scientific_name": "Support Supplements",
+    "normalized_trade_name": "Prostenal",
+    "normalized_strengths": [
+      "320 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "المادة العلمية مكتوبة Support Supplements فقط دون مكونات محددة."
+  },
+  {
+    "source_file": "ادوية الكلى.xlsx",
+    "group_id": "renal",
+    "raw_scientific_name": "Support Supplements",
+    "raw_trade_name": "Prosta tab br",
+    "raw_strengths": "160mg, 320mg",
+    "normalized_scientific_name": "Support Supplements",
+    "normalized_trade_name": "Prosta tab br",
+    "normalized_strengths": [
+      "160 mg",
+      "320 mg"
+    ],
+    "status": "held_for_clarification",
+    "note": "المادة العلمية مكتوبة Support Supplements فقط دون مكونات محددة."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Amlodipine",
+    "raw_trade_name": "Amlodipine",
+    "raw_strengths": "( 10 mg ) ( 5 mg ) ( 2.5mg )",
+    "normalized_scientific_name": "Amlodipine",
+    "normalized_trade_name": "Amlodipine",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "رُتبت التركيزات تصاعدياً."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Nifedipine",
+    "raw_trade_name": "Adalat",
+    "raw_strengths": "10mg , 20mg ,30mg, 60mg",
+    "normalized_scientific_name": "Nifedipine",
+    "normalized_trade_name": "Adalat",
+    "normalized_strengths": [
+      "10 mg",
+      "20 mg",
+      "30 mg",
+      "60 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Diltiazem",
+    "raw_trade_name": "BI TILDIEM",
+    "raw_strengths": "60mg ,90mg ,120mg",
+    "normalized_scientific_name": "Diltiazem",
+    "normalized_trade_name": "BI TILDIEM",
+    "normalized_strengths": [
+      "60 mg",
+      "90 mg",
+      "120 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Verapamil",
+    "raw_trade_name": "Isoptin",
+    "raw_strengths": "40mg , 80mg , 240mg",
+    "normalized_scientific_name": "Verapamil",
+    "normalized_trade_name": "Isoptin",
+    "normalized_strengths": [
+      "40 mg",
+      "80 mg",
+      "240 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Valsartan",
+    "raw_trade_name": "Diovan",
+    "raw_strengths": "80mg , 160mg",
+    "normalized_scientific_name": "Valsartan",
+    "normalized_trade_name": "Diovan",
+    "normalized_strengths": [
+      "80 mg",
+      "160 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "losartan",
+    "raw_trade_name": "Losart fort",
+    "raw_strengths": "50mg , 100mg",
+    "normalized_scientific_name": "Losartan",
+    "normalized_trade_name": "Losart fort",
+    "normalized_strengths": [
+      "50 mg",
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Candesartan",
+    "raw_trade_name": "Atacand",
+    "raw_strengths": "4mg , 8mg , 16mg ,32mg",
+    "normalized_scientific_name": "Candesartan",
+    "normalized_trade_name": "Atacand",
+    "normalized_strengths": [
+      "4 mg",
+      "8 mg",
+      "16 mg",
+      "32 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Telmisartan",
+    "raw_trade_name": "Micardis",
+    "raw_strengths": "20mg , 40mg ,80mg",
+    "normalized_scientific_name": "Telmisartan",
+    "normalized_trade_name": "Micardis",
+    "normalized_strengths": [
+      "20 mg",
+      "40 mg",
+      "80 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Lisinopril",
+    "raw_trade_name": "Lisinopril",
+    "raw_strengths": "2.5mg, 5mg ,10mg",
+    "normalized_scientific_name": "Lisinopril",
+    "normalized_trade_name": "Lisinopril",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Enalapril",
+    "raw_trade_name": "Enalapril",
+    "raw_strengths": "5mg ,10mg , 20mg",
+    "normalized_scientific_name": "Enalapril",
+    "normalized_trade_name": "Enalapril",
+    "normalized_strengths": [
+      "5 mg",
+      "10 mg",
+      "20 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Ramipril",
+    "raw_trade_name": "Ramipril",
+    "raw_strengths": "1.25mg , 2.5mg ,5mg , 10mg",
+    "normalized_scientific_name": "Ramipril",
+    "normalized_trade_name": "Ramipril",
+    "normalized_strengths": [
+      "1.25 mg",
+      "2.5 mg",
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Captopril",
+    "raw_trade_name": "Captopril",
+    "raw_strengths": "5mg , 25mg",
+    "normalized_scientific_name": "Captopril",
+    "normalized_trade_name": "Captopril",
+    "normalized_strengths": [
+      "5 mg",
+      "25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Indapamide",
+    "raw_trade_name": "N a t r i l i x",
+    "raw_strengths": "1.5mg , 2.5 mg",
+    "normalized_scientific_name": "Indapamide",
+    "normalized_trade_name": "Natrilix",
+    "normalized_strengths": [
+      "1.5 mg",
+      "2.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Bisoprolol",
+    "raw_trade_name": "C o n c o r",
+    "raw_strengths": "2.5mg, 5mg, 10mg",
+    "normalized_scientific_name": "Bisoprolol",
+    "normalized_trade_name": "Concor",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "أزيلت المسافات الواقعة داخل الاسم التجاري."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Atenolol",
+    "raw_trade_name": "Atenolol",
+    "raw_strengths": "5 0 m g , 1 0 0 m g",
+    "normalized_scientific_name": "Atenolol",
+    "normalized_trade_name": "Atenolol",
+    "normalized_strengths": [
+      "50 mg",
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "أزيلت المسافات الواقعة داخل الأرقام والوحدة."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Metoprolol",
+    "raw_trade_name": "Metoprolol",
+    "raw_strengths": "50mg , 100mg",
+    "normalized_scientific_name": "Metoprolol",
+    "normalized_trade_name": "Metoprolol",
+    "normalized_strengths": [
+      "50 mg",
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Carvedilol",
+    "raw_trade_name": "Dilatrend",
+    "raw_strengths": "3.125mg, 6.25mg , 12.5mg ,25mg",
+    "normalized_scientific_name": "Carvedilol",
+    "normalized_trade_name": "Dilatrend",
+    "normalized_strengths": [
+      "3.125 mg",
+      "6.25 mg",
+      "12.5 mg",
+      "25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Nebivolol",
+    "raw_trade_name": "N e b i l e t",
+    "raw_strengths": "2.5mg , 5mg , 10mg",
+    "normalized_scientific_name": "Nebivolol",
+    "normalized_trade_name": "Nebilet",
+    "normalized_strengths": [
+      "2.5 mg",
+      "5 mg",
+      "10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "أزيلت المسافات الواقعة داخل الاسم التجاري."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Spironolactone",
+    "raw_trade_name": "Spironolactone",
+    "raw_strengths": "20mg , 25mg ,40mg ,100mg",
+    "normalized_scientific_name": "Spironolactone",
+    "normalized_trade_name": "Spironolactone",
+    "normalized_strengths": [
+      "20 mg",
+      "25 mg",
+      "40 mg",
+      "100 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Idroclorotiazide",
+    "raw_trade_name": "ESIDREX",
+    "raw_strengths": "12.5mg , 25mg, 50mg",
+    "normalized_scientific_name": "Hydrochlorothiazide",
+    "normalized_trade_name": "ESIDREX",
+    "normalized_strengths": [
+      "12.5 mg",
+      "25 mg",
+      "50 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Furosemide",
+    "raw_trade_name": "Furosemide",
+    "raw_strengths": "20mg, 40mg",
+    "normalized_scientific_name": "Furosemide",
+    "normalized_trade_name": "Furosemide",
+    "normalized_strengths": [
+      "20 mg",
+      "40 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Doxazosin",
+    "raw_trade_name": "CARDURA",
+    "raw_strengths": "1mg, 2mg , 4mg",
+    "normalized_scientific_name": "Doxazosin",
+    "normalized_trade_name": "Cardura",
+    "normalized_strengths": [
+      "1 mg",
+      "2 mg",
+      "4 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Methyldopa",
+    "raw_trade_name": "ALDOMET",
+    "raw_strengths": "250mg, 500mg",
+    "normalized_scientific_name": "Methyldopa",
+    "normalized_trade_name": "Aldomet",
+    "normalized_strengths": [
+      "250 mg",
+      "500 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Telmisartan + idroclorotiazide",
+    "raw_trade_name": "MicardisPlus",
+    "raw_strengths": "( 80mg /25mg ) ( 40mg/12.5mg )",
+    "normalized_scientific_name": "Telmisartan + Hydrochlorothiazide",
+    "normalized_trade_name": "MicardisPlus",
+    "normalized_strengths": [
+      "80 mg/25 mg",
+      "40 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Valsartan / Hydrochlorothiazide",
+    "raw_trade_name": "ARBITEN PLUS",
+    "raw_strengths": "(80mg/12.5mg ), (160mg/12.5mg )",
+    "normalized_scientific_name": "Valsartan + Hydrochlorothiazide",
+    "normalized_trade_name": "ARBITEN PLUS",
+    "normalized_strengths": [
+      "80 mg/12.5 mg",
+      "160 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Valsartan /Amlodipine /Hydrochlorothiazide",
+    "raw_trade_name": "Angiosar",
+    "raw_strengths": "(160/5/25mg), (160/5/12.5mg),(320/10/25mg),(160/10/12.5mg),(160/5/15mg )",
+    "normalized_scientific_name": "Valsartan + Amlodipine + Hydrochlorothiazide",
+    "normalized_trade_name": "Angiosar",
+    "normalized_strengths": [
+      "160 mg/5 mg/12.5 mg",
+      "160 mg/10 mg/12.5 mg",
+      "160 mg/5 mg/25 mg",
+      "320 mg/10 mg/25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "حُذف 160/5/15 mg لأنه قيمة ملتبسة وغير متسقة مع بقية الصف."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Amlodipine + Valsartan",
+    "raw_trade_name": "EXFORGE",
+    "raw_strengths": "(5/80mg ) , (10/160mg) , (5/160mg)",
+    "normalized_scientific_name": "Amlodipine + Valsartan",
+    "normalized_trade_name": "Exforge",
+    "normalized_strengths": [
+      "5 mg/80 mg",
+      "10 mg/160 mg",
+      "5 mg/160 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Kandesartan / hidroklorotiyazid",
+    "raw_trade_name": "Atacand Plus",
+    "raw_strengths": "(32/12.5mg) , (32/25mg) ,(16/12.5mg)",
+    "normalized_scientific_name": "Candesartan + Hydrochlorothiazide",
+    "normalized_trade_name": "Atacand Plus",
+    "normalized_strengths": [
+      "32 mg/12.5 mg",
+      "32 mg/25 mg",
+      "16 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Irbesartan / Indrocliratizide",
+    "raw_trade_name": "Co Aprovel",
+    "raw_strengths": "300/25mg ,150/12.5mg, 300/12.5mg",
+    "normalized_scientific_name": "Irbesartan + Hydrochlorothiazide",
+    "normalized_trade_name": "Co Aprovel",
+    "normalized_strengths": [
+      "300 mg/25 mg",
+      "150 mg/12.5 mg",
+      "300 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Kandesartan/ hidroklorotiyazid",
+    "raw_trade_name": "plopress plus",
+    "raw_strengths": "8mg/12.5mg , 16mg/12.5mg ,32mg/12.5mg",
+    "normalized_scientific_name": "Candesartan + Hydrochlorothiazide",
+    "normalized_trade_name": "Plopress Plus",
+    "normalized_strengths": [
+      "8 mg/12.5 mg",
+      "16 mg/12.5 mg",
+      "32 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Irbesartan /Amlobi",
+    "raw_trade_name": "Aproft",
+    "raw_strengths": "300/10mg , 300/5mg , 150/5mg",
+    "normalized_scientific_name": "Irbesartan + Amlodipine",
+    "normalized_trade_name": "Aproft",
+    "normalized_strengths": [
+      "300 mg/10 mg",
+      "300 mg/5 mg",
+      "150 mg/5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Olmesartan / Amlodipine",
+    "raw_trade_name": "SEVIKAR",
+    "raw_strengths": "20/5mg , 40/5mg , 20/10mg , 40/10mg",
+    "normalized_scientific_name": "Olmesartan + Amlodipine",
+    "normalized_trade_name": "Sevikar",
+    "normalized_strengths": [
+      "20 mg/5 mg",
+      "40 mg/5 mg",
+      "20 mg/10 mg",
+      "40 mg/10 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Amiloride + Idroclorotiazide",
+    "raw_trade_name": "MODURETIC",
+    "raw_strengths": "5/50mg",
+    "normalized_scientific_name": "Amiloride + Hydrochlorothiazide",
+    "normalized_trade_name": "Moduretic",
+    "normalized_strengths": [
+      "5 mg/50 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Bisoprolol +Hydrichlorothiazide",
+    "raw_trade_name": "Concor Plus",
+    "raw_strengths": "10/25mg , 5/12.5mg",
+    "normalized_scientific_name": "Bisoprolol + Hydrochlorothiazide",
+    "normalized_trade_name": "Concor Plus",
+    "normalized_strengths": [
+      "10 mg/25 mg",
+      "5 mg/12.5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Nebivolol Hcl / Hydrochlorothiazide",
+    "raw_trade_name": "NEBILET PLUS",
+    "raw_strengths": "5/12.5mg , 5/25mg",
+    "normalized_scientific_name": "Nebivolol + Hydrochlorothiazide",
+    "normalized_trade_name": "NEBILET PLUS",
+    "normalized_strengths": [
+      "5 mg/12.5 mg",
+      "5 mg/25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Indapamide + Amlodipine",
+    "raw_trade_name": "NATRIXAM",
+    "raw_strengths": "1.5/10mg , 1.5/5mg",
+    "normalized_scientific_name": "Indapamide + Amlodipine",
+    "normalized_trade_name": "Natrixam",
+    "normalized_strengths": [
+      "1.5 mg/10 mg",
+      "1.5 mg/5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Perindopril + Indapamid",
+    "raw_trade_name": "CAVERSYL Plus",
+    "raw_strengths": "10/2.5mg , 5/1.25mg",
+    "normalized_scientific_name": "Perindopril + Indapamide",
+    "normalized_trade_name": "Coversyl Plus",
+    "normalized_strengths": [
+      "10 mg/2.5 mg",
+      "5 mg/1.25 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  },
+  {
+    "source_file": "ادويه الضغط.xlsx",
+    "group_id": "antihypertensives",
+    "raw_scientific_name": "Perindopril + Amlodipine",
+    "raw_trade_name": "COVERAM",
+    "raw_strengths": "10/10mg , 5/10mg , 10/5mg , 5/5mg",
+    "normalized_scientific_name": "Perindopril + Amlodipine",
+    "normalized_trade_name": "Coveram",
+    "normalized_strengths": [
+      "10 mg/10 mg",
+      "5 mg/10 mg",
+      "10 mg/5 mg",
+      "5 mg/5 mg"
+    ],
+    "status": "approved_for_import",
+    "note": "تنسيق إملائي ومسافات ووحدات فقط."
+  }
+]

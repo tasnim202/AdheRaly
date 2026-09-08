@@ -1,0 +1,36 @@
+name: AdheRa Store Compliance
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "lib/**"
+      - "android/**"
+      - "ios/**"
+      - "pubspec.yaml"
+      - "pubspec.lock"
+      - "tool/adhera_release_preflight.py"
+      - ".github/workflows/app-store-compliance.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: AdheRa-specific preflight
+        run: python3 tool/adhera_release_preflight.py .
+
+      - name: Fetch pinned compliance playbook
+        shell: bash
+        run: |
+          git clone --quiet https://github.com/mjmirza/app-store-compliance.git /tmp/app-store-compliance
+          git -C /tmp/app-store-compliance checkout --quiet --detach ca9c70a5c6e80cd07d187561f7f61acdc7764e83
+
+      - name: Apple and Google rejection guard
+        shell: bash
+        run: bash /tmp/app-store-compliance/agent-os/hooks/app-store-compliance-guard.sh "$GITHUB_WORKSPACE"
+
